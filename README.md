@@ -48,7 +48,7 @@
 Apps and tools I built and use daily.
 
 **macOS**
-- <img src="https://github.com/euxx/volume-grid/raw/main/.github/assets/icon.png" width="20" align="absmiddle"> [**Volume Grid**](https://github.com/euxx/volume-grid) - Classic 16-tile volume HUD for macOS Tahoe 26, with output device switching and multi-display support
+- <img src="https://github.com/euxx/volume-grid/raw/main/.github/assets/icon.png" width="20" align="absmiddle"> [**Volume Grid**](https://github.com/euxx/volume-grid) - Classic 16-tile volume HUD for macOS, with output device switching and multi-display support
 - <img src="https://github.com/euxx/copied/raw/main/.github/assets/icon.png" width="20" align="absmiddle"> [**Copied**](https://github.com/euxx/copied) - Brief, consistent visual feedback when copying succeeds
 
 **Browser**
